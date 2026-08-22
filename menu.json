@@ -1,0 +1,69 @@
+{
+ "menuUrl": "https://genatsvale.clopos.menu",
+ "items": [
+  {
+   "img": "menu-genatsvale-salad",
+   "price": 14,
+   "az": {
+    "n": "Genatsvale salatı, acılı",
+    "d": "Dana əti, qoz, qırmızı lobya, aysberq, qırmızı soğan, göyərti, pul bibər"
+   },
+   "ru": {
+    "n": "Острый салат «Генацвале»",
+    "d": "Телятина, грецкий орех, красная фасоль, айсберг, красный лук, зелень, перец"
+   },
+   "en": {
+    "n": "Spicy Genatsvale salad",
+    "d": "Veal, walnut, red beans, iceberg, red onion, herbs, chilli flakes"
+   }
+  },
+  {
+   "img": "menu-khinkali",
+   "price": 1.7,
+   "az": {
+    "n": "Xəngəl, qaynadılmış (1 ədəd)",
+    "d": "Mal əti, xəmir, gürcü ədviyyatları"
+   },
+   "ru": {
+    "n": "Хинкали варёные (1 шт)",
+    "d": "Говядина, тесто, грузинские специи"
+   },
+   "en": {
+    "n": "Boiled khinkali (1 pc)",
+    "d": "Beef, dough, Georgian spices"
+   }
+  },
+  {
+   "img": "menu-acharuli",
+   "price": 16,
+   "az": {
+    "n": "Acar xaçapurisi",
+    "d": "Ağ və mozarella pendirləri, yumurta, xəmir, kərə yağı"
+   },
+   "ru": {
+    "n": "Хачапури по-аджарски",
+    "d": "Белый сыр и моцарелла, яйцо, тесто, сливочное масло"
+   },
+   "en": {
+    "n": "Adjarian khachapuri",
+    "d": "White cheese and mozzarella, egg, dough, butter"
+   }
+  },
+  {
+   "img": "menu-ojakhuri",
+   "price": 13,
+   "az": {
+    "n": "Ocaxuri, ət",
+    "d": "Dana əti, kartof, soğan, sarımsaq, pomidor, bibər, nar dənəsi, svan duzu"
+   },
+   "ru": {
+    "n": "Оджахури с телятиной",
+    "d": "Телятина, картофель, лук, чеснок, помидор, перец, зёрна граната, сванская соль"
+   },
+   "en": {
+    "n": "Ojakhuri with veal",
+    "d": "Veal, potato, onion, garlic, tomato, pepper, pomegranate, Svan salt"
+   }
+  }
+ ]
+}

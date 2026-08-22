@@ -1,0 +1,7 @@
+.DS_Store
+Thumbs.db
+
+# рабочие заметки и запасные фото, на хостинг не нужны
+README.md
+images/README.md
+images/extra/
